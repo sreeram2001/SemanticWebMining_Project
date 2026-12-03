@@ -1,6 +1,5 @@
 {
   "_about": "Variant -> Lightcast skill name (without its bracketed qualifier). Run check_aliases after the download to list targets Lightcast does not use, then fix them here.",
-
   "js": "javascript",
   "es6": "javascript",
   "javascript es6": "javascript",
@@ -33,7 +32,6 @@
   "restful api": "representational state transfer",
   "restful apis": "representational state transfer",
   "restful services": "representational state transfer",
-
   "postgres": "postgresql",
   "postgre sql": "postgresql",
   "mongo": "mongodb",
@@ -44,7 +42,6 @@
   "ms sql server": "microsoft sql servers",
   "etl": "extract transform load",
   "nosql databases": "nosql",
-
   "k8s": "kubernetes",
   "aws": "amazon web services",
   "amazon aws": "amazon web services",
@@ -59,7 +56,6 @@
   "hadoop": "apache hadoop",
   "kafka": "apache kafka",
   "airflow": "apache airflow",
-
   "ml": "machine learning",
   "dl": "deep learning",
   "ai": "artificial intelligence",
@@ -68,19 +64,18 @@
   "scikit learn": "scikit-learn",
   "data visualisation": "data visualization",
   "data viz": "data visualization",
-
-  "excel": "microsoft excel",
-  "ms excel": "microsoft excel",
+  "excel": "use spreadsheets software",
+  "ms excel": "use spreadsheets software",
   "advanced excel": "microsoft excel",
-  "word": "microsoft word",
-  "ms word": "microsoft word",
-  "powerpoint": "microsoft powerpoint",
-  "ms powerpoint": "microsoft powerpoint",
+  "word": "use word processing software",
+  "ms word": "use word processing software",
+  "powerpoint": "use presentation software",
+  "ms powerpoint": "use presentation software",
   "outlook": "microsoft outlook",
   "ms outlook": "microsoft outlook",
-  "ms office": "microsoft office",
+  "ms office": "use microsoft office",
   "office 365": "microsoft office",
-  "microsoft office suite": "microsoft office",
+  "microsoft office suite": "use microsoft office",
   "ms office suite": "microsoft office",
   "ms project": "microsoft project",
   "visio": "microsoft visio",
@@ -93,7 +88,6 @@
   "indesign": "adobe indesign",
   "premiere pro": "adobe premiere pro",
   "salesforce crm": "salesforce",
-
   "crm": "customer relationship management",
   "erp": "enterprise resource planning",
   "seo": "search engine optimization",
@@ -107,16 +101,20 @@
   "agile development": "agile methodology",
   "project mgmt": "project management",
   "hr": "human resources",
-
   "cyber security": "cyber security",
   "cybersecurity": "cyber security",
   "infosec": "information security",
   "tcp/ip": "internet protocol suite",
-
   "gaap": "generally accepted accounting principles",
   "us gaap": "generally accepted accounting principles",
   "cpa": "certified public accountant",
   "cpr": "cardiopulmonary resuscitation",
   "ehr": "electronic health records",
-  "emr": "electronic medical record"
+  "emr": "electronic medical record",
+  "microsoft excel": "use spreadsheets software",
+  "spreadsheets": "use spreadsheets software",
+  "microsoft word": "use word processing software",
+  "microsoft powerpoint": "use presentation software",
+  "microsoft office": "use microsoft office",
+  "office suite": "use microsoft office"
 }
